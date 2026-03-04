@@ -1,0 +1,15 @@
+# Node / tooling
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Wrangler / CF
+.wrangler/
+.dev.vars
+.env
+.env.*
+*.log
+
+# OS
+.DS_Store

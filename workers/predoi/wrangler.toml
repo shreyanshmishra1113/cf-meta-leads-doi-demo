@@ -1,0 +1,18 @@
+name = "meta-leads-predoi-demo"
+main = "src/index.js"
+compatibility_date = "2025-01-01"
+
+[triggers]
+crons = ["*/5 * * * *"]
+
+[[kv_namespaces]]
+binding = "STATS"
+id = "REPLACE_WITH_YOUR_KV_ID_STATS"
+
+[[kv_namespaces]]
+binding = "META_PROJECTS"
+id = "REPLACE_WITH_YOUR_KV_ID_META_PROJECTS"
+
+[[services]]
+binding = "DOI_SVC"
+service = "meta-leads-doi-confirm-demo"

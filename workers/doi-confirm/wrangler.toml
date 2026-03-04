@@ -1,0 +1,15 @@
+name = "meta-leads-doi-confirm-demo"
+main = "src/index.js"
+compatibility_date = "2025-01-01"
+
+[[kv_namespaces]]
+binding = "DOI_SENT"
+id = "REPLACE_WITH_YOUR_KV_ID_DOI_SENT"
+
+[[kv_namespaces]]
+binding = "DOI_TOKENS"
+id = "REPLACE_WITH_YOUR_KV_ID_DOI_TOKENS"
+
+[[kv_namespaces]]
+binding = "STATS"
+id = "REPLACE_WITH_YOUR_KV_ID_STATS"
